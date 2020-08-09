@@ -1,3 +1,13 @@
 Here's the meat of what this Wiki is all about.
 
 Recipes how to accomplish common (and uncommon) but necessary tasks within Unity using the ECS and Jobs system.
+
+Task List:
+* Instantiating Hybrid ECS
+* Destroying Hybrid ECS
+* Creating Worlds
+* Moving Data Between Worlds
+* Scheduling Jobs in Frame Lifecycle
+* Long Running Jobs
+* Unity Physics (Basic Collision)
+* Unity Physics Optimizations
