@@ -2,7 +2,8 @@ Here's the meat of what this Wiki is all about.
 
 Recipes how to accomplish common (and uncommon) but necessary tasks within Unity using the ECS and Jobs system.
 
-## Task List:
+#Task List
+## Real World DOTS:
 * Instantiating Hybrid ECS
 * Destroying Hybrid ECS
 * Working with Singletons (the correct way)
@@ -14,3 +15,8 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 * Long Running Jobs
 * Unity Physics (Basic Collision)
 * Unity Physics Optimizations
+
+## Migration
+
+### To 0.13
+* IJobForEachWithEntity (Deprecated)
