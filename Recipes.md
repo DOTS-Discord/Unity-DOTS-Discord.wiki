@@ -5,6 +5,9 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 Task List:
 * Instantiating Hybrid ECS
 * Destroying Hybrid ECS
+* Working with Singletons (the correct way)
+* Working with Managed Data in ECS/Jobs
+* MonoBehaviour / Component Data Exchange
 * Creating Worlds
 * Moving Data Between Worlds
 * Scheduling Jobs in Frame Lifecycle
