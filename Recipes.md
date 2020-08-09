@@ -19,7 +19,7 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 * Unity Physics (Basic Collision)
 * Unity Physics Optimizations
 
-## Migration
+## Version Migration
 
 ### To 0.13
 * IJobForEachWithEntity (Deprecated)
