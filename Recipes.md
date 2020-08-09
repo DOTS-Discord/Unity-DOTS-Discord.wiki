@@ -5,6 +5,8 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 # Task List
 ## Real World DOTS:
 * Instantiating Hybrid ECS
+* Prefabs
+* Recommended GameObject Structure for Future Migration
 * Destroying Hybrid ECS
 * Working with Singletons (the correct way)
 * Working with Managed Data in ECS/Jobs
