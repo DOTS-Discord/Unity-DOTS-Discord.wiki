@@ -10,6 +10,7 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 * Destroying Hybrid ECS
 * Working with Singletons (the correct way)
 * Working with Managed Data in ECS/Jobs
+* So You Have Lots of ScriptableObject Data?
 * MonoBehaviour / Component Data Exchange
 * Creating Worlds
 * Moving Data Between Worlds
