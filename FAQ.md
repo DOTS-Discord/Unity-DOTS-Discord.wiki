@@ -3,7 +3,7 @@
 ## Millions of things going on at once! Sign me up!
 Not so fast. You really have to understand the state of things with ECS and DOTS in general.
 
-Right now, Unity is releasing it as a developer preview. As of Unity 2020.1 it's even more difficult to install. Documentation is non-existent and terrible. A YouTube video or a forum post from even a few months ago might be telling you to use APIs that are deprecated today.
+Right now, Unity is releasing it as a developer preview. As of Unity 2020.1 it's [even more difficult to install](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Installing-DOTS-Package-in-Unity-2020.1). Documentation is non-existent and terrible. A YouTube video or a forum post from even a few months ago might be telling you to use APIs that are deprecated today.
 
 Is there hope? Yes.
 
