@@ -86,8 +86,6 @@ public class SystemMonstersChasePlayer : SystemBase
             
          // You could have all the monsters chase the player around by
          // using playerEntityTranslation.Value here!
-            
-    }
 
        }).WithoutBurst().Run();
 
