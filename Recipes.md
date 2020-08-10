@@ -8,6 +8,7 @@ Note that the Task List below is common requests that we see in the #dots Discor
 ## Real World DOTS:
 * Instantiating Hybrid ECS
 * Prefabs
+* [Selecting a Single Entity by Component](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Selecting-a-Single-Entity-by-a-Component)
 * Recommended GameObject Structure for Future Migration
 * Destroying Hybrid ECS
 * [Single Source of Truth and Database like behaviour in ECS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Single-Source-of-Truth-Database-like-behaviour-in-ECS/)
