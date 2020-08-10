@@ -10,7 +10,7 @@ Note that the Task List below is common requests that we see in the #dots Discor
 * Prefabs
 * Recommended GameObject Structure for Future Migration
 * Destroying Hybrid ECS
-* Single Source of Truth/Database-like behaviour in ECS
+* [Single Source of Truth and Database like behaviour in ECS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Single-Source-of-Truth-Database-like-behaviour-in-ECS/)
 * Working with Singletons (the correct way)
 * Working with Managed Data in ECS/Jobs
 * So You Have Lots of ScriptableObject Data?
