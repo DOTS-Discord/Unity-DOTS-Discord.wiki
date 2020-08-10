@@ -22,7 +22,7 @@ public struct Player : IComponentData { }
 
 ```
 
-This first example is how to run a System on your Player Entity itself.
+This first example is how to run a System on your Player Entity itself. Technically if multiple Entity's had our Player Component on them, they would all be affected by this System. However, we only "tagged" our one Entity, so the System will only affect it.
 
 ### SystemPlayerMove.cs
 
