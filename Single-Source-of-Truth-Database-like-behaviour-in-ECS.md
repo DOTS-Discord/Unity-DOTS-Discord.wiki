@@ -98,7 +98,7 @@ public class GameState : SystemBase
 }
 ```
 
-The NativeHashMap called "State" can now be accessed globally by any System that 
+The NativeHashMap called "State" can now be accessed globally by any System that "injects" it. 
 
 
 
