@@ -1,12 +1,14 @@
 ## Basic example 1:
 
+### MonoBehaviour Singleton Class with a NativeContainer
+
 A Monobehaviour script featuring utilizing a singleton pattern that instantiates a NativeContainer can be used share access across all ECS systems and worlds.
 
 For this example, we will use a NativeHashMap.
 
 ### GameState.cs
 
-``
+```
 public class GameState : MonoBehaviour
 {
     private static GameState instance;
@@ -42,11 +44,11 @@ public class GameState : MonoBehaviour
         State.Dispose();
     }
 }
-``
+```
 
 The NativeHashMap called "State" can now be accessed globally by any System.
 
-``
+```
 public class ExampleSystem : SystemBase
 {
   float test;
@@ -57,4 +59,4 @@ public class ExampleSystem : SystemBase
         Entities.ForEach((ref ExampleComponent exampleComponent) => { }).Run();
     
 }
-``
+```
