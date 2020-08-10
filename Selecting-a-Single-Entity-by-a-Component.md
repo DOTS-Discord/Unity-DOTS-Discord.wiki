@@ -1,1 +1,92 @@
-yay
+_by AlexWilkinson_
+
+> ECS 0.13
+
+One of the most confusing things when you first start using ECS is "If everything is processed in batches, how do I just select ONE entity? I just want to select my player"!
+
+Fear no more - this is the simplest way to select a single Entity. 
+
+Why select a single entity? Maybe you want to add components, or get a value from one of their components for use in another System. For example, you may need your Player's world location in another System that decides where to spawn enemies!
+
+For this example, we will select our Player Entity by "tagging" it with a Player Component. 
+
+Attach this Component script to your player's GameObject in Unity's Editor window. You could also add this Component through code if you're instantiating your player's Entity that way.
+
+### Player.cs
+
+```C# 
+
+[GenerateAuthoringComponent]
+
+public struct Player : IComponentData { }
+
+```
+
+This first example is how to run a System on your Player Entity itself.
+
+### SystemPlayerMove.cs
+
+```C#
+public class SystemPlayerMove : SystemBase
+{
+    protected override void OnUpdate()
+    {
+
+        Entities
+        .ForEach((ref Translation translation, in Player player) =>
+        {
+          // In this example Entity ForEach loop we are accessing our Player's Translation component, so we can move them around!
+          // In fact, we can access virtually any Component on our Player entity and modify it here.
+
+          translation.value.x += 1;
+
+
+        }).Run();
+    }
+}
+```
+
+In this next System, we are going to pull data from our Player Entity into a DIFFERENT System.
+
+We are using the GetSingletonEntity() method, which means there can only be ONE Entity with the Player Component on it for this to work!
+
+### SystemMonstersChasePlayer.cs
+
+```C#
+
+public class SystemMonstersChasePlayer : SystemBase
+{    
+    public EntityQuery playerQuery;
+    public Entity playerEntity;
+
+    protected override void OnCreate()
+    {
+        // These lines make sure an Entity with the Player component exists before we try to grab the Entity!
+        playerQuery = GetEntityQuery(ComponentType.ReadOnly<Player>());
+        RequireForUpdate(playerQuery);
+    }
+
+    protected override void OnStartRunning()
+    {
+        // Get the only Entity that has the Player Component on it! 
+        // There must only be one Entity with the Player Component on it, or this will not work!
+
+        playerEntity = GetSingletonEntity<Player>();
+    }
+
+    protected override void OnUpdate()
+    {     
+       // Now that we have a reference to the Player Entity, we can grab data from any Component on it that we want!
+        Translation playerEntityTranslation = GetComponent<Translation>(playerEntity);
+
+        Entities.ForEach((ref Monster monster) => {
+            
+         // You could have monsters chase the player around by using your player's playerEntityTranslation.Value here!
+            
+    }
+
+       }).WithoutBurst().Run();
+
+    }
+}
+```
