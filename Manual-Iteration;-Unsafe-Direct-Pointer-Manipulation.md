@@ -27,6 +27,7 @@ public unsafe class CalculateDraftSystem : SystemBase
     // if any of them are aligned, adds some amount to their draft vector in that direction
     protected override void OnUpdate()
     {
+        // count is incremented by external systems whenever an entity with draft is created
         var draftData = new NativeArray<Draft>(count, Allocator.TempJob);
         var gotLTW = Dependency;
         var ltw = draftQuery.ToComponentDataArrayAsync<LocalToWorld>(Allocator.TempJob, out gotLTW);
@@ -40,7 +41,7 @@ public unsafe class CalculateDraftSystem : SystemBase
         draftQuery.AddDependency(Dependency);
         var writeOutput = Dependency;
         
-        // This is the final output from all of this.  We apply counter torque to the draft balls
+        // This is the final output.  We copy the data back to the components from our array.
         draftQuery.CopyFromComponentDataArrayAsync(draftData, out writeOutput);
         
         // we cant deallocate this array until after writeOutput is finished, so I put it in a job on its own
