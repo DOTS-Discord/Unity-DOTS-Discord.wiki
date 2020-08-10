@@ -17,7 +17,8 @@ Note that the Task List below is common requests that we see in the #dots Discor
 * MonoBehaviour / Component Data Exchange
 * Creating Worlds
 * Moving Data Between Worlds
-* Scheduling Jobs in Frame Lifecycle
+* Scheduling Jobs/Systems in Frame Lifecycle
+* ECS Systems Dependencies / Sequential Order
 * Long Running Jobs
 * Unity Physics (Basic Collision)
 * Unity Physics Optimizations
