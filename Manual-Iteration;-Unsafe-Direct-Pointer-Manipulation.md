@@ -1,10 +1,8 @@
-_by Gearles#1951_
+_by Gearless#1951_
 
 > Unity 2020.1.0f1
 > Entities 0.13.0-preview.24
 > Unity Physics 0.4.1-preview July 27, 202
-
-Description of what it does.
 
 
 ***
@@ -93,5 +91,3 @@ public unsafe class CalculateDraftSystem : SystemBase
 ```
 
 ***
-
-Any follow up thoughts?
