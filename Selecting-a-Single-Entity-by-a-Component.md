@@ -35,8 +35,9 @@ public class SystemPlayerMove : SystemBase
         Entities
         .ForEach((ref Translation translation, in Player player) =>
         {
-          // In this example Entity ForEach loop we are accessing our Player's Translation component, so we can move them around!
-          // In fact, we can access virtually any Component on our Player entity and modify it here.
+          // In this example Entity ForEach loop we are accessing our Player's Translation component, 
+          // so we can move them around! In fact, we can access virtually any Component 
+          // on our Player entity and modify it here.
 
           translation.value.x += 1;
 
@@ -61,7 +62,8 @@ public class SystemMonstersChasePlayer : SystemBase
 
     protected override void OnCreate()
     {
-        // These lines make sure an Entity with the Player component exists before we try to grab the Entity!
+        // These lines make sure an Entity with the Player component exists
+        // before we try to grab the Entity!
         playerQuery = GetEntityQuery(ComponentType.ReadOnly<Player>());
         RequireForUpdate(playerQuery);
     }
@@ -76,12 +78,14 @@ public class SystemMonstersChasePlayer : SystemBase
 
     protected override void OnUpdate()
     {     
-       // Now that we have a reference to the Player Entity, we can grab data from any Component on it that we want!
+       // Now that we have a reference to the Player Entity, we can grab data from 
+       // any Component on it that we want!
         Translation playerEntityTranslation = GetComponent<Translation>(playerEntity);
 
         Entities.ForEach((ref Monster monster) => {
             
-         // You could have monsters chase the player around by using your player's playerEntityTranslation.Value here!
+         // You could have all the monsters chase the player around by
+         // using playerEntityTranslation.Value here!
             
     }
 
