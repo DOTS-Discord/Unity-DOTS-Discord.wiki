@@ -38,11 +38,14 @@ public class GameState : MonoBehaviour
         State.TryGetValue(1, out test);
         Debug.Log("Hey! The NativeContainer is working... here's entry 1: " + test);
     }
+
     public void Update(){ }
+
     public void Destroy()
     {
         State.Dispose();
     }
+
 }
 ```
 
