@@ -6,7 +6,7 @@ One of the most confusing things when you first start using ECS is "If everythin
 
 Fear no more - this is the simplest way to select a single Entity. 
 
-Why select a single entity? Maybe you want to add components, or get a value from one of their components for use in another System. For example, you may need your Player's world location in another System that decides where to spawn enemies!
+Selecting a single Entity allows us to add Components, or get a value from a Component on that Entity for use in another System. For example, you may need your Player's world location in another System that directs monsters towards their location!
 
 For this example, we will select our Player Entity by "tagging" it with a Player Component. 
 
