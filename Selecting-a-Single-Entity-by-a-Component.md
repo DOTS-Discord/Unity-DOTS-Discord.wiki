@@ -37,7 +37,7 @@ public class SystemPlayerMove : SystemBase
         {
           // In this example Entity ForEach loop we are accessing our Player's Translation component, 
           // so we can move them around! In fact, we can access virtually any Component 
-          // on our Player entity and modify it here.
+          // (by adding a ref to it in our ForEach loop) on our Player entity and modify it here.
 
           translation.value.x += 1;
 
