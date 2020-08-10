@@ -9,16 +9,16 @@ Description of what it does.
 
 ### SomeFile.cs
 
-What this file does
+What this file does and what to do with it
 
 ```C#
 public code
 ```
 
 ### SomeSecondFile.cs
-_/Assets/Recommended/Path_
+_/Assets/Required/Path_
 
-What this file does
+What this file does and what to do with it
 
 ```C#
 public code2
