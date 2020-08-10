@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 1. [Millions of things going on at once! Where do I sign up?!](#millions-of-things-going-on-at-once-where-do-i-sign-up)
-2. [I'm new to Unity, should I use DOTS or ECS?](#I'm-new-to-Unity,-should-I-use-DOTS-or-ECS?)
+2. [I'm new to Unity, should I use DOTS or ECS?](#im-new-to-unity-should-i-use-dots-or-ecs)
 3. [I'm new to programming, should I use DOTS?](#im-new-to-programming-should-i-use-dots)
 
 ## Millions of things going on at once! Where do I sign up?!
