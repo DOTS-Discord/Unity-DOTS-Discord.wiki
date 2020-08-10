@@ -67,7 +67,9 @@ public class ExampleSystem : SystemBase
 
 ### GetOrCreateSystem on a System with a NativeContainer
 
-This method is similar to basic example 1, but keeps everything in ECS "land" by using a System, then "injecting" it into another System with 
+This method is similar to basic example 1, but keeps everything in ECS "land" by using a System. 
+
+The System is then "injected" into other Systems with the EntityManager.World.GetOrCreateSystem<SystemName>(); method.
 
 ```
 public class GameState : SystemBase
@@ -95,6 +97,10 @@ public class GameState : SystemBase
 
 }
 ```
+
+The NativeHashMap called "State" can now be accessed globally by any System that 
+
+
 
 ```
 public class ExampleSystem : SystemBase
