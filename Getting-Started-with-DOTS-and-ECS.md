@@ -2,7 +2,7 @@ So, just days after 2020.1 was release, I personally had a difficult time gettin
 
 If you're just getting into ECS, you might feel the same way. Don't, it's not you. It's the documentation.
 
-So, here are my recommendations of the things that helped me sort out what's what. Even though they're a bit dating, the meat of the concepts are there, and you can maybe seem some light in tunnel.
+So, here are my recommendations of the things that helped me sort out what's what. Even though they're a bit dated, the meat of the concepts are there, and maybe they can help you see some light in tunnel.
 
 ### I recommend reviewing in this order
 
