@@ -8,7 +8,7 @@ For this example, we will use a NativeHashMap.
 
 ### GameState.cs
 
-```
+```C#
 public class GameState : MonoBehaviour
 {
     private static GameState instance;
@@ -50,7 +50,7 @@ The NativeHashMap called "State" can now be accessed globally by any System.
 
 The nice thing about this approach is there is virtually no "boiler plate" that has to be added to each System to access the shared data.
 
-```
+```C#
 public class ExampleSystem : SystemBase
 {
   float test;
@@ -71,7 +71,7 @@ This method is similar to basic example 1, but keeps everything in ECS "land" by
 
 The System is then "injected" into other Systems with the EntityManager.World.GetOrCreateSystem<SystemName>(); method.
 
-```
+```C#
 public class GameState : SystemBase
 {
    
@@ -102,7 +102,7 @@ The NativeHashMap called "State" can now be accessed globally by any System that
 
 
 
-```
+```C#
 public class ExampleSystem : SystemBase
 {
 
