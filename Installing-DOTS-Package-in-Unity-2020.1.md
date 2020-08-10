@@ -8,3 +8,10 @@ The gist:
 5. Click "Add"
 6. Wait... No, I'm not kidding, wait a few seconds. It's coming....
 7. You should see the package appear in the In Project list
+
+Note:
+
+The Entities package won't appear in your Package Manager.
+
+But you can check the Hybrid Renderer's dependencies and you'll see it's checked.
+If you want to see the Entities package in your Package Manager, paste in "com.unity.entities" in the "Add Package from git URL..." and click "Add"
