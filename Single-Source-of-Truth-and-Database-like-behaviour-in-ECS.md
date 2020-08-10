@@ -4,7 +4,7 @@ _by AlexWilkinson_
 
 A common question in ECS is "How do I store data that can be shared between Systems?". These examples answer that question.
 
-Please be aware that ECS needs "blittable" types for jobs / parallel processing. You will want to make sure you are copying what you need out of the NativeContainer into a variable (of a blittable type) instead of referencing the NativeContainers data directly.
+Please be aware that ECS needs "blittable" types for jobs / parallel processing. You will want to make sure you are copying what you need out of the NativeContainer into variables (of blittable types) instead of referencing the NativeContainers data directly.
 
 Additionally, during an ECS parallel job you will need to modify the NativeContainer using buffers, as to avoid overwriting data that is currently being read by other Systems.
 
