@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+1. [Millions of things going on at once! Where do I sign up?!](#Millions-of-things-going-on-at-once!-Where-do-I-sign-up?!)
+
 ## Millions of things going on at once! Where do I sign up?!
 Not so fast. You really have to understand the state of things with ECS and DOTS in general.
 
