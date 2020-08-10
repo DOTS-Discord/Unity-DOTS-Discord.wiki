@@ -98,7 +98,7 @@ public class GameState : SystemBase
 
         int test;
 
-        State.TryGetValue(1, out test);
+        StateMaster.TryGetValue(1, out test);
         Debug.Log("Hey! The GameState NativeContainer is working... here's entry 1: " + test);
 
     }
@@ -111,7 +111,7 @@ public class GameState : SystemBase
 }
 ```
 
-The NativeHashMap called "State" can now be accessed globally by any System that "injects" it. 
+The NativeHashMap called "StateMaster" can now be accessed globally by any System that "injects" it. 
 
 
 
