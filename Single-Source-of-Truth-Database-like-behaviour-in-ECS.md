@@ -2,7 +2,7 @@
 
 ### MonoBehaviour Singleton Class with a NativeContainer
 
-A Monobehaviour script featuring utilizing a singleton pattern that instantiates a NativeContainer can be used share access across all ECS systems and worlds.
+A MonoBehaviour script featuring utilizing a singleton pattern that instantiates a NativeContainer can be used share access across all ECS systems and worlds.
 
 For this example, we will use a NativeHashMap.
 
@@ -36,7 +36,7 @@ public class GameState : MonoBehaviour
         float test;
 
         State.TryGetValue(1, out test);
-        Debug.Log("Hey! The MonoBehaviour is working... here's entry 1: " + test);
+        Debug.Log("Hey! The NativeContainer is working... here's entry 1: " + test);
     }
     public void Update(){ }
     public void Destroy()
@@ -46,7 +46,9 @@ public class GameState : MonoBehaviour
 }
 ```
 
-The NativeHashMap called "State" can now be accessed globally by any System.
+The NativeHashMap called "State" can now be accessed globally by any System. 
+
+The nice thing about this approach is there is virtually no "boiler plate" that has to be added to each System to access the shared data.
 
 ```
 public class ExampleSystem : SystemBase
@@ -58,5 +60,65 @@ public class ExampleSystem : SystemBase
 
         Entities.ForEach((ref ExampleComponent exampleComponent) => { }).Run();
     
+}
+```
+
+## Basic example 2:
+
+### GetOrCreateSystem on a System with a NativeContainer
+
+This method is similar to basic example 1, but keeps everything in ECS "land" by using a System, then "injecting" it into another System with 
+
+```
+public class GameState : SystemBase
+{
+   
+    public NativeHashMap<int, int> StateMaster = new NativeHashMap<int, int>(2, Allocator.Persistent);
+
+    protected override void OnCreate()
+    {
+
+        StateMaster.TryAdd(1, 5);
+        StateMaster.TryAdd(2, 6);
+
+        int test;
+
+        State.TryGetValue(1, out test);
+        Debug.Log("Hey! The GameState NativeContainer is working... here's entry 1: " + test);
+
+    }
+
+    protected override void OnDestroy()
+    {
+        StateMaster.Dispose();
+    }
+
+}
+```
+
+```
+public class ExampleSystem : SystemBase
+{
+
+    NativeHashMap<int, int> State; 
+
+    int test;
+
+    protected override void OnCreate()
+    {
+        State = EntityManager.World.GetOrCreateSystem<GameState>().StateMaster;
+    }
+
+    protected override void OnUpdate()
+    {
+
+      State.TryGetValue(1, out test);
+
+      Debug.Log("Hey! The System is working... here's entry 1: " + test);
+
+      Entities.ForEach((ref ExampleComponent exampleComponent) => {  }).Run();
+
+    }
+
 }
 ```
