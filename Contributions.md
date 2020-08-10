@@ -6,3 +6,4 @@ You can find us on the official Unity Discord, #dots
 
 # Contribution Requests:
 * Whenever possible, tag the version of ECS/Hybrid Renderer/Jobs/etc that information and code snippets are for
+* We made a template for you to use for [Recipe](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Example-Recipe-Contribution-Template) pages
