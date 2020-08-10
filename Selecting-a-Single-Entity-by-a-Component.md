@@ -49,7 +49,7 @@ public class SystemPlayerMove : SystemBase
 
 In this next System, we are going to pull data from our Player Entity into a DIFFERENT System - one that isn't iterating directly over the Player Entity's data in it's forEach loop, and would normally not have access to it.
 
-We are using the GetSingletonEntity() method, which means there can only be ONE Entity with the Player Component on it for this to work!
+We are using the GetSingletonEntity() method, which means there can only be ONE Entity with the Player Component on it for this to work! The method will return an error otherwise.
 
 ### SystemMonstersChasePlayer.cs
 
