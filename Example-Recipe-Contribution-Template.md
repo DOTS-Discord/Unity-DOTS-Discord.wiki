@@ -16,6 +16,7 @@ public code
 ```
 
 ### SomeSecondFile.cs
+_/Assets/Recommended/Path_
 
 What this file does
 
