@@ -1,4 +1,4 @@
-So, you're excited to learn dots/ecs. You watch some videos to get your feet wet, and your brain exploded in questions, such as 
+So, you're excited to learn DOTS/ECS. You watch some videos to get your feet wet, and your brain exploded in questions, such as 
 
 "What is Data-Oriented Design and how do I imagine it?" OR..
 
@@ -100,12 +100,21 @@ Similar to getting query results from your SQL statements, it will obviously ret
 
 And like I said before, the system will move left to right, up to down, performing your task without skipping over a column or a row.
 
+### Wait a minute?
+***
+
+`If this is how ECS is, why can't we just use lists or arrays then in monobehaviours and have a script that only has an update loop to work on them?`
+
+Each monobehaviour component is a class. Each class is a reference type. And each reference type is stored in the heap. Meaning, they're not really close to one another. The purpose of ECS is making your CPU spend more time doing the work, rather than spend time waiting for the RAM to throw in another position variable because it somehow got stored at the other end of the memory address. ECS doesn't make sense now if your code is "spotty" in memory.
+
+That's why in ECS, data, and how you use and store that data, should be the central driving plot of your development.
+
 ### Archetypes
 ***
 
-And finally, archetypes. 
+And finally, Archetypes. 
 
-An Archetype is a unique group of Components. Think of them as tables of your database.
+In short, an Archetype is a unique group of Components. Think of them as tables of your database.
 
 Let's assume the example we have before. 
 
