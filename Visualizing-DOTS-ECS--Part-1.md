@@ -16,7 +16,7 @@ But TL;DR, think databases.
 
 So first, let's define our terms. (in a 3-year-old way)
 
-1. Entities - Is just an entity container, or for some, they're also indexes (I like to call them indexes too) that holds your Components(data).
+1. Entities - Is just an empty container, or for some, they're also indexes (I like to call them indexes too) that holds your Components(data).
 2. Components - is your data; i.e. your ints, vector3's, floats, or what not. 
 They **don't** have any function whatsoever, meaning that you can't do: `private void MyFunction(){/*some code here*/}`
 3. Systems - They're the ones that have functions that acts on the Components to do some manipulation or what have you.
