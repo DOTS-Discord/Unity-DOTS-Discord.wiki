@@ -15,7 +15,7 @@ So, here are my recommendations of the things that helped me sort out what's wha
 ## What Next?
 Well, the best way is to get into it by doing. I recommend making a new project and then trying some simple things out yourself. Make some ECS things. Make some Jobs.
 
-Then, isolate one small system in your current Unity project that could possibly benefit. Benchmark it in Release mode. If you didn't benchmark, you're just guessing, and that's not very scientific of you is it now?
+Then, isolate one small system in your current Unity project that could possibly benefit. Benchmark it before importing the DOTS packages, in Release mode. If you didn't benchmark, you're just guessing, and that's not very scientific of you is it now?
 
 Convert that one system to DOTS the best you can. Benchmark it again. Is it faster? Does it use less CPU? Is it slower? Why?
 
