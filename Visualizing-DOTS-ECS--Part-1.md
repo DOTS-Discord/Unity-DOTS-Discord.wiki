@@ -44,7 +44,7 @@ So Entities are nothing more than indexes; your Primary Keys in a database. But 
 
 Well, just like relational databases, if we make 2 tables, 1 table have a Primary Key, and the other doesn't have a Foreign Key to that table, we don't know who owns which data. You can have a Tree on the mountain and a rock in a lake, but since we don't have an Entity to serve as your Primary Key, your Tree can be under a lake and your Rock can be on a mountain. So they're very important to keep your data relative to one another.
 
-Now this isn't representative of how Unity stores your data in memory. But it's just a helpful image for you to easily understand DOD.
+Now this isn't representative of how Unity stores your data in memory. But it's just a helpful image for you to easily understand ECS.
 
 ### Components
 ***
