@@ -9,8 +9,9 @@ So, here are my recommendations of the things that helped me sort out what's wha
 1. [Understanding data-oriented design for entity component systems - Unity at GDC 2019](https://www.youtube.com/watch?v=0_Byw9UMn9g)
 2. [Converting your game to DOTS - Unite Copenhagen 2019](https://youtu.be/BNMrevfB6Q0)
 3. [Entity Component System for Unity: Getting Started](https://www.raywenderlich.com/7630142-entity-component-system-for-unity-getting-started)
-4. [Game Object Conversion and SubScene](https://gametorrahod.com/game-object-conversion-and-subscene/)
-5. [Options for Entity Interaction](https://www.youtube.com/watch?v=KuGRkC6wzMY)
+4. [Options for Entity Interaction](https://www.youtube.com/watch?v=KuGRkC6wzMY)
+5. [GameObject Conversion and SubScene](https://gametorrahod.com/game-object-conversion-and-subscene/)
+ 
 
 ## What Next?
 Well, the best way is to get into it by doing. I recommend making a new project and then trying some simple things out yourself. Make some ECS things. Make some Jobs.
