@@ -67,7 +67,7 @@ They're basically your columns in our database analogy.
 
 One of the things that makes ECS wickedly fast is linear memory layout. And this table above shows that.
 Let's say you want to update all the positions of your Entities.
-Well, all the CPU will do is change all the values that's in column 1, it doesn't need to turn left, right, or up to look for a Position Component, all it needs is to go down and change values, that it! This making the instruction very predictable for the CPU to do.
+Well, all the CPU will do is change all the values that's in column 1, it doesn't need to turn left, right, or up to look for a Position Component, all it needs is to go down and change values, that it! This makes the instruction very predictable for the CPU to do.
 
 ### Systems and Querying data
 ***
