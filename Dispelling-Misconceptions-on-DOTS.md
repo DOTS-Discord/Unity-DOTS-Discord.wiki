@@ -58,7 +58,7 @@ Now the job system doesn't necessarily mean it doesn't HAVE safety checks. Such 
 
 You can compute for math related problems. OR you can do a sorting algo while your game is running. OR you can make your own multi-threaded physics system. The ideas are endless!
 
-Humor me with this example, let's say that you have 500 cubes. And you want to make them jump randomly using some force. And your force is whatever a decimal place of pi, a random generator that RNG's between (1Billion - 10Billion) picks. Meaning it's either the 1-billionth decimal place or the 99-billionth decimal place of Pi. And instead of working on an existing data you want to compute for it. 
+Humor me with this example, let's say that you have 500 cubes. And you want to make them jump randomly using some force. And your force is whatever a decimal place of pi, a random generator that RNG's between (1Billion - 10Billion) picks. Meaning it's either the 1-billionth decimal place or the 9.99-billionth decimal place of Pi. And instead of working on an existing data you want to compute for it. 
 
 We all know that computing for pi is crazy difficult. And considering that you need to do that 500 times, you can now imagine the level bottleneck that you'll get from it.
 
