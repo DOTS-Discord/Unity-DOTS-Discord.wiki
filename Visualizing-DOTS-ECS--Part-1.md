@@ -158,7 +158,43 @@ Our Archetype PRS, becomes invalid because we have a Rendering Component in Enti
     | Entity B | Position | Rotation |   Scale  | Rendering |
     =========================================================
 
-And now our Archetypes are valid. 
+And now our Archetypes are valid.
+
+"What if we remove a component? Say that Scale Component of Entity A. What would happen?"
+
+<!-- language: lang-none -->
+
+    Archetype PRS:
+    ==================================
+    | Entity A | Position | Rotation | 
+    =============================================
+    | Entity C | Position | Rotation |   Scale  |
+    =============================================
+    
+    Archetype PRS-but-with-Rendering:
+    =========================================================
+    | Entity B | Position | Rotation |   Scale  | Rendering |
+    =========================================================
+ 
+Well then, just like before, this violates Archetype PRS. So we need to create a new Archetype, and move the anomalous Entity.
+
+<!-- language: lang-none -->
+
+    Archetype PR-but-no-Scaling:
+    ==================================
+    | Entity A | Position | Rotation | 
+    ==================================
+    
+    Archetype PRS:
+    =============================================
+    | Entity C | Position | Rotation |   Scale  |
+    =============================================
+    
+    Archetype PRS-but-with-Rendering:
+    =========================================================
+    | Entity B | Position | Rotation |   Scale  | Rendering |
+    =========================================================
+
 
 "But how is this useful? Aren't we just making it hard for the CPU to process data?"
 
