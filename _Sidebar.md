@@ -9,3 +9,5 @@
 [GitHub Projects for DOTS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/List-of-DOTS-GitHub-Projects)
 
 [FAQ](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/FAQ)
+
+[Contribute](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Contributions)
