@@ -4,7 +4,7 @@ Here is the place we share the most helpful content we've found in relation to D
 
 | Resource:                                           | Difficulty:  | ECS version: | Link:                                                                                        |
 |-----------------------------------------------------|--------------|--------------|----------------------------------------------------------------------------------------------|
-| How to install Unity DOTS/ECS:                      | Beginner     | Unknown      | https://www.youtube.com/watch?v=aQFhwuayFGA                                                
+| [How to install Unity DOTS/ECS:](https://www.youtube.com/watch?v=aQFhwuayFGA)                      | Beginner     | Unknown      | https://www.youtube.com/watch?v=aQFhwuayFGA                                                
 | **Unity Learn Tutorials:**                              |              |              |                                                                                              
 | Entity Component System                             | Beginner     | Unknown      | https://learn.unity.com/tutorial/entity-component-system                                     |
 | What is DOTS and why is it important?               | Beginner     | Unknown      | https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important                        
