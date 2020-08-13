@@ -4,7 +4,7 @@
 
 [Best Practices](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Best-Practices)
 
-[External Resources](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Information-Sources)
+[External Resources](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Resources)
 
 [GitHub Projects](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/List-of-DOTS-GitHub-Projects)
 
