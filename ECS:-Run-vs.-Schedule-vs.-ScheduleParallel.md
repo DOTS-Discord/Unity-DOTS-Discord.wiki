@@ -14,13 +14,13 @@ Entities
 
 
 **Run()**
-Will execute the job right now. This is useful when you know it's going to needed immediately
+Will execute the job right now. This is useful when you know it's going to be needed immediately
 
 **Schedule()**
-Will execute the job to run, when it can. This is useful when you know it's needed sometime, but it's not urgent.
+Will execute the job to run, when it can. This is useful when you know it's needed sometime, but it's not urgent
 
 **ScheduleParallel()**
-Will execute the job to run when it can, but the iteration of the loop will be broken down into threads as it can.
+Will execute the job to run when it can, but the iteration of the loop will be broken down into threads
 
 
 ## Cool, so We use ScheduleParallel for Everything?
