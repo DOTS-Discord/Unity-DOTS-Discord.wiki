@@ -55,29 +55,3 @@ This should be your default if you're working on small quantities of Entities on
 The only way to really know is to run against actual game data and situations, and profile. Not hypothetical data just to prove you can put big numbers on the screen, but actual realistic data that represents gameplay in a variety of situations.
 
 An easy way to do this is just collect the counts of things in a system, and spit that out every second. Your things per second, or TPS, and then play the game and log that. Now, run your simulations against those numbers in your spawners, over about that same frequency of change.
-
-
-## An Unproven Experiment
-In theory, if during profiling you notice a significant discrepancy between Schedule and ScheduleParallel as the game spools up, you could change your scheduling based on quantity.
-
-Lets say in this example, that below around 600 it runs better on average as Schedule, and above up to the maximum of 2000 it runs better on ScheduleParallel
-
-```C#
-int count = 0;
-Entities.WithAll<Translation, MyComponent, MyOtherComponent>().ForEach((in Translation w, in MyComponentt, in MyOtherComponentf) => { qty++; } ).Run();
-
-if (count > 600) {
-   Entities
-      .ForEach(ref Translation, ref MyComponent, in MyOtherComponent) {
-           //Your Work
-      })
-      .ScheduleParallel();
-}
-else {
-   Entities
-      .ForEach(ref Translation, ref MyComponent, in MyOtherComponent) {
-           //Your Work
-      })
-      .Schedule();
-}
-```
