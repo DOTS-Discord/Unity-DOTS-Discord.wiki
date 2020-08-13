@@ -29,13 +29,3 @@ Here is the place we share the most helpful content we've found in relation to D
 | **Other:**                                              |              |              |                                                                                              
 | [Dungeon Keeper tile map tutorial](https://tech.innogames.com/dungeonburst-building-dungeonkeeper-with-unity-ecs-and-burst/)                    | Advanced     | Unknown      
 | [Ashkan's space shooter project](https://github.com/ElliotB256/ECSCombat)                      | N/A          | Unknown                                                            
-
-# 0.13 (2020)
-* ECS Unity Official https://docs.unity3d.com/Packages/com.unity.entities@0.13/manual/index.html
-
-# 0.9 (2020)
-
-# 0.8 (2020)
-
-# Outdated
-... really now, we don't want to get much older than that, but there's still useful nuggets out there
