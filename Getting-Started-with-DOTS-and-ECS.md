@@ -11,7 +11,8 @@ So, here are my recommendations of the things that helped me sort out what's wha
 3. [Entity Component System for Unity: Getting Started](https://www.raywenderlich.com/7630142-entity-component-system-for-unity-getting-started)
 4. [Options for Entity Interaction](https://www.youtube.com/watch?v=KuGRkC6wzMY)
 5. [GameObject Conversion and SubScene](https://gametorrahod.com/game-object-conversion-and-subscene/)
- 
+
+Here's a big list of [additional external resources (tutorials, videos, etc)](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Information-Sources)
 
 ## What Next?
 Well, the best way is to get into it by doing. I recommend making a new project and then trying some simple things out yourself. Make some ECS things. Make some Jobs.
