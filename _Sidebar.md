@@ -1,3 +1,5 @@
+[Home](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki)
+
 [Getting Started](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Getting-Started-with-DOTS-and-ECS)
 
 [Recipes](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Recipes)
