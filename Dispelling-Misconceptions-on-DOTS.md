@@ -1,16 +1,17 @@
 ## Let's break down the Data Oriented Technology Stack
 
-DOTS is comprised of 3 parts.
+DOTS is the umbrella name for Unity's suite of engine features, which aim to bring high performance to Unity.
+The core of DOTS is comprised of 3 parts:
 
-1. Entity Component System
-2. Job System
-3. Burst Compiler
+1. The Entity Component System
+2. The Job System
+3. The Burst Compiler
 
-These 3 make up DOTS.
+Together they lay out the foundation upon which Unity will base other packages upon(though they may all be used independently of each other).
 
 #### "But what the h*ll are they?"
 
-## ECS
+## The Entity Component System(ECS)
 
 Is a way to write your code that you achieve linear memory layout. This means that the data you want to process next is right next to whatever you're processing right now. This reduces seek time and makes CPU do more work to churn out your output data faster!
 
