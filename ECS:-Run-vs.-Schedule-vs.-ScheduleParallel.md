@@ -52,7 +52,9 @@ When it needs to be _right now_. A case for this is initialization, where you ne
 This should be your default if you're working on small quantities of Entities on each query. You keep in mind the dependencies and have them clearly marked on your systems. Your data topology in IComponentData structs is optimal. You've setup your code in the system to be Burst capable. You are zen.
 
 ## Final Thoughts
-The only way to really know is to run against actual game data and situations, and profile. 
+The only way to really know is to run against actual game data and situations, and profile. Not hypothetical data just to prove you can put big numbers on the screen, but actual realistic data that represents gameplay in a variety of situations.
+
+An easy way to do this is just collect the counts of things in a system, and spit that out every second. Your things per second, or TPS, and then play the game and log that. Now, run your simulations against those numbers in your spawners, over about that same frequency of change.
 
 
 ## An Unproven Experiment
