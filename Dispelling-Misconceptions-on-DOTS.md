@@ -7,7 +7,7 @@ The core of DOTS is comprised of 3 parts:
 2. The Job System
 3. The Burst Compiler
 
-Together they lay out the foundation upon which Unity will base other packages upon(though they may all be used independently of each other).
+Together they lay out the foundation upon which Unity will base other modules(such as navigation, audio and physics), though they may be used independently of each other.
 
 #### "But what the h*ll are they?"
 
