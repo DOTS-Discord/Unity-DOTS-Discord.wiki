@@ -2,8 +2,8 @@ There's a lot of people out there struggling through Unity's DOTS system, just l
 
 Here is the place we share the most helpful content we've found in relation to DOTS, ECS, Jobs... and coding in general.
 
-| Resource:                                           | Difficulty:  | ECS version: | Link:                                                                                        |
-|-----------------------------------------------------|--------------|--------------|----------------------------------------------------------------------------------------------|
+| Resource:                                           | Difficulty:  | ECS version:                                                                                        |
+|-----------------------------------------------------|--------------|--------------
 | [How to install Unity DOTS/ECS:](https://www.youtube.com/watch?v=aQFhwuayFGA)                      | Beginner     | Unknown                                             
 | **Unity Learn Tutorials:**                              |              |                                                                                                        
 | [Entity Component System](https://learn.unity.com/tutorial/entity-component-system)                             | Beginner     | Unknown   
