@@ -1,7 +1,8 @@
 Here we have a bunch of best practices based on general conditions
 
-## Task List
-* When to Use ParallelFor, Schedule, or Run
+* [When to use Run, Schedule, or ScheduleParalle](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/ECS:-Run-vs.-Schedule-vs.-ScheduleParallel)
+
+### Task List
 * What Can BurstCompile, and What Can't?
 * Removing Branching
 * Getting GameObject Prefabs Ready for ECS
