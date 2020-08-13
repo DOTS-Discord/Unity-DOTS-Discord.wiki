@@ -17,7 +17,7 @@ Here's a big list of [additional external resources](https://github.com/DOTS-Dis
 ## What Next?
 Well, the best way is to get into it by doing. I recommend making a new project and then trying some simple things out yourself. Make some ECS things. Make some Jobs.
 
-Need instructions how to [install the DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Installing-DOTS-Package-in-Unity-2020.1), or want a list of the [latest DOTS packages]https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages?
+Need instructions how to [install the DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Installing-DOTS-Package-in-Unity-2020.1), or want a list of the [latest DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages)?
 
 Then, isolate one small system in your current Unity project that could possibly benefit. Benchmark it before importing the DOTS packages, in Release mode. If you didn't benchmark, you're just guessing, and that's not very scientific of you is it now?
 
