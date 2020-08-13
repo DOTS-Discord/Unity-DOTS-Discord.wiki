@@ -7,8 +7,8 @@ The gist:
 4. Paste in the following: com.unity.rendering.hybrid
 5. Click "Add"
 6. Wait... No, I'm not kidding, wait a few seconds. It's likely coming....
-7. You may need to click an empty space in the Package Manager if nothing happens after 10 seconds
-8. You should see the package appear in the In Project list
+7. You may need to click an empty space in the Package Manager if nothing happens
+8. You should see progress bars and then the package appear in the In Project list
 
 Note:
 
