@@ -13,6 +13,7 @@ Note that the Task List below is common requests that we see in the #dots Discor
 * Destroying Hybrid ECS
 * [Authoring to Create Colliders from Standard Unity Terrains](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Authoring-to-create-colliders-from-standard-unity-terrains)
 * [Single Source of Truth and Database like behaviour in ECS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Single-Source-of-Truth-and-Database-like-behaviour-in-ECS)
+* [Manual Iteration](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Manual-Iteration;-Unsafe-Direct-Pointer-Manipulation)
 * Working with Singletons (the correct way)
 * Working with Managed Data in ECS/Jobs
 * So You Have Lots of ScriptableObject Data?
