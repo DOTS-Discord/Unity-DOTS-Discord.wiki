@@ -6,13 +6,13 @@ The gist:
 3. Click the + icon and and select "Add Package from git URL..."
 4. Paste in the following: com.unity.rendering.hybrid
 5. Click "Add"
-6. Wait... No, I'm not kidding, wait a few seconds. It's likely coming....
-7. You may need to click an empty space in the Package Manager if nothing happens
-8. You should see progress bars and then the package appear in the In Project list
+6. Take your hand off the mouse. No, I'm not kidding, wait a few seconds. It's likely coming....
+7. You may need to click an empty space in the Package Manager if nothing happens in 10 seconds
+8. You should see progress bars and then the Hybrid Rendering package appear in the In Project list
 
-Note:
+
+### Note:
 
 The Entities package won't appear in your Package Manager.
 
-But you can check the Hybrid Renderer's dependencies and you'll see it's checked.
-If you want to see the Entities package in your Package Manager, paste in "com.unity.entities" in the "Add Package from git URL..." and click "Add"
+But you can check the Hybrid Renderer's dependencies and you'll see it's checked. If you want to see the Entities package in your Package Manager, paste in "com.unity.entities" in the "Add Package from git URL..." and click "Add"
