@@ -13,13 +13,13 @@ Entities
 ```
 
 
-Run()
+**Run()**
 Will execute the job right now. This is useful when you know it's going to needed immediately
 
-Schedule()
+**Schedule()**
 Will execute the job to run, when it can. This is useful when you know it's needed sometime, but it's not urgent.
 
-ScheduleParallel()
+**ScheduleParallel()**
 Will execute the job to run when it can, but the iteration of the loop will be broken down into threads as it can.
 
 
