@@ -6,4 +6,38 @@ You can find us on the [official Unity Discord](https://discord.com/invite/unity
 
 # Contribution Requests:
 * Whenever possible, tag the version of ECS/Hybrid Renderer/Jobs/etc that information and code snippets are for
-* We made a template for you to use for [Recipe](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Example-Recipe-Contribution-Template) pages
+* Please use the contribution template below when submitting code/recipe examples
+
+# Contribution template:
+
+_by Author Name_
+
+> ECS 0.13
+
+Description of what the code does.
+
+
+***
+
+
+### SomeFile.cs
+
+What this file does and what to do with it
+
+```C#
+public code
+```
+
+### SomeSecondFile.cs
+_/Assets/Required/Path_
+
+What this file does and what to do with it
+
+```C#
+public code2
+```
+
+
+***
+
+Any follow up thoughts?
