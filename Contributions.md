@@ -4,7 +4,7 @@ We created this wiki as a way to share code snippets, examples, and information 
 
 You can find us on the [official Unity Discord](https://discord.com/invite/unity), #dots
 
-# Contribution Requests:
+### Contribution Requests:
 * Whenever possible, tag the version of ECS/Hybrid Renderer/Jobs/etc that information and code snippets are for
 * Please use the contribution template below when submitting code/recipe examples
 
