@@ -25,6 +25,12 @@ Note that the Task List below is common requests that we see in the #dots Discor
 * Long Running Jobs
 * Unity Physics (Basic Collision)
 * Unity Physics Optimizations
+* Setup using Addressables
+* Scene Initialization and Dynamic Scene Loading
+* Flow Transitions
+* Character Animation, Environment Animation
+* Interop with Legacy - Triggering Effects/Playing Sounds from ECS
+
 
 ## Version Migration
 
