@@ -18,11 +18,15 @@ But, we really recommend you only come into DOTS if:
 4. OR - You're crazy enough to release a game with highly experimental preview technology. You mad lad / lass, you.
 
 ## I'm new to Unity, should I use DOTS or ECS?
-Really... I recommend no. We won't stop you, but we recommend this mostly because the documentation is terrible, and secondly the current system is in a state of wild fluctuation.
+For DOTS, and making Jobs... I would say yes, as long as you understand that the API does change now and again and you'll want to keep it up to date.
 
-You can make great games without DOTS and the existing MonoBehaviour workflow. We've all done it for years, and there's hundreds of thousands of things made with Unity using this workflow. The documentation, tutorials, and reference materials are excellent. You have so much resources in this workflow at your disposal, and it will make your life so much easier.
+Jobs, Unity.Mathematics and the Burst Compiler can add so much performance to your game, even used here in there in spots that are computation heavy. Getting into this workflow you'll learn about the Unity Profiler, structuring and creating Jobs, and managing that data that will serve you well for years to come.
 
-Game development is difficult enough as it is. Keep an eye on DOTS, check out how we recommend you structure GameObjects (link needed), but learn to build things first and come back when it's more mature.
+For ECS, really... I recommend no. Nobody will stop you, but recommend this mostly because the documentation is terrible, and secondly the current system is in a state of wild fluctuation and you'll need to be updating lots of code a few times a year.
+
+You can make great games without ECS and the existing MonoBehaviour workflow. We've all done it for years, and there's hundreds of thousands of things made with Unity using this workflow. The documentation, tutorials, and reference materials are excellent. You have so much resources in this workflow at your disposal, and it will make your life so much easier.
+
+Game development is difficult enough as it is. Keep an eye on ECS, check out how we recommend you structure GameObjects (link needed), but learn to build things first and come back when it's more mature.
 
 ## I'm new to programming, should I use DOTS?
 
