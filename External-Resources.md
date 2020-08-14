@@ -8,7 +8,9 @@ Here is the place we share the most helpful content we've found in relation to D
 | **Unity Learn Tutorials:**                              |              |                                                                                                        
 | [Entity Component System](https://learn.unity.com/tutorial/entity-component-system)                             | Beginner     | Unknown   
 | [What is DOTS and why is it important?](https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important)               | Beginner     | Unknown                
-| [Unity ECS Github Example projects](https://github.com/Unity-Technologies/EntityComponentSystemSamples   )                   | Beginner     | Unknown                         
+| [Unity ECS Github Example projects](https://github.com/Unity-Technologies/EntityComponentSystemSamples   )                   | Beginner     | Unknown  
+| **2020 Unite - Now Videos:**                    |              |        
+| [New functionality in DOTS Physics](https://www.youtube.com/watch?v=n_5RGdF7Doo)                        | Beginner     | Unknown                                                        
 | **2019 Unite - Copenhagen Videos:**                    |              |                                                                                                        
 | [Converting your game to DOTS](https://www.youtube.com/watch?v=BNMrevfB6Q0&list=PLX2vGYjWbI0RzLRaqsqcgnuc2RvLPTUmi&index=8)                        | Beginner     | Unknown     
 | [Converting Scene Data to DOTS](https://www.youtube.com/watch?v=TdlhTrq1oYk&list=PLX2vGYjWbI0RzLRaqsqcgnuc2RvLPTUmi&index=10)                       | Beginner     | Unknown      
