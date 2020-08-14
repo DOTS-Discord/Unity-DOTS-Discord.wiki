@@ -47,6 +47,42 @@ public class SystemPlayerMove : SystemBase
 }
 ```
 
+#### Using `WithAll` instead of `in`
+
+The `in` statement is used for reading only data that's inside the component. But what are we reading from a tag? While the above example is correct, a better solution is to use the `WithAll<>()`. Think of WithAll<>() as a filter.
+
+```C#
+public class SystemPlayerMove : SystemBase
+{
+    protected override void OnUpdate()
+    {
+
+        Entities
+        .WithAll<Player>()
+        .ForEach((ref Translation translation) =>
+        {
+
+          //As you can see, using with all, you get the same entity as if using you're
+          //using the in statement.
+
+        }).Run();
+    }
+}
+```
+#### `WithAll` `WithAny` `WithNone`
+
+Now this is already beyond the purpose of this page. But allow me briefly touch on these so you can better select a single entity from your potentially thousands of entities.
+
+1. WithAll - all components must be present in the entity to be filtered in.
+2. WithAny - any one of these components must be present in the entity to be filtered in.
+3. WithNone - none of these components should be present to be filtered in.
+
+Note that it said components, with an s; plural. You can use any component and how many components to serve as your filter!
+
+`WithAny<Player, Smallfry, Boss>()`
+
+### Using `GetSingletonEntity()`
+
 In this next System, we are going to pull data from our Player Entity into a DIFFERENT System - one that isn't iterating directly over the Player Entity's data in it's forEach loop, and would normally not have access to it.
 
 We are using the GetSingletonEntity() method, which means there can only be ONE Entity with the Player Component on it for this to work! The method will return an error otherwise.
