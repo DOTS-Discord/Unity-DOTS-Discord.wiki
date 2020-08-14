@@ -1,8 +1,4 @@
-Here's the meat of what this Wiki is all about.
-
 Recipes how to accomplish common (and uncommon) but necessary tasks within Unity using the ECS and Jobs system.
-
-Note that the Task List below is common requests that we see in the #dots Discord channel, and we're hoping for contributors.
 
 ## Real World DOTS:
 * [Selecting a Single Entity by a Component](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Selecting-a-Single-Entity-by-a-Component)
@@ -12,6 +8,9 @@ Note that the Task List below is common requests that we see in the #dots Discor
 
 
 ### Task List
+
+Common requests that we see in the #dots Discord channel, and we're hoping for contributors.
+
 * Instantiating Hybrid ECS
 * Prefabs
 * Recommended GameObject Structure for Future Migration
