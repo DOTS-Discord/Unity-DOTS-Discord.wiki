@@ -4,16 +4,18 @@ Recipes how to accomplish common (and uncommon) but necessary tasks within Unity
 
 Note that the Task List below is common requests that we see in the #dots Discord channel, and we're hoping for contributors.
 
-# Task List
 ## Real World DOTS:
-* Instantiating Hybrid ECS
-* Prefabs
 * [Selecting a Single Entity by a Component](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Selecting-a-Single-Entity-by-a-Component)
-* Recommended GameObject Structure for Future Migration
-* Destroying Hybrid ECS
 * [Authoring to Create Colliders from Standard Unity Terrains](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Authoring-to-create-colliders-from-standard-unity-terrains)
 * [Single Source of Truth and Database like behaviour in ECS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Single-Source-of-Truth-and-Database-like-behaviour-in-ECS)
 * [Manual Iteration](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Manual-Iteration;-Unsafe-Direct-Pointer-Manipulation)
+
+
+### Task List
+* Instantiating Hybrid ECS
+* Prefabs
+* Recommended GameObject Structure for Future Migration
+* Destroying Hybrid ECS
 * Working with Singletons (the correct way)
 * Working with Managed Data in ECS/Jobs
 * So You Have Lots of ScriptableObject Data?
