@@ -9,6 +9,8 @@ Here is the place we share the most helpful content we've found in relation to D
 | [Entity Component System](https://learn.unity.com/tutorial/entity-component-system)                             | Beginner     | Unknown   
 | [What is DOTS and why is it important?](https://learn.unity.com/tutorial/what-is-dots-and-why-is-it-important)               | Beginner     | Unknown                
 | [Unity ECS Github Example projects](https://github.com/Unity-Technologies/EntityComponentSystemSamples   )                   | Beginner     | Unknown  
+| **Playlists:**                    |              |        
+| [Brian Will ECS Overview](https://www.youtube.com/playlist?list=PLIbUZ3URbL0Eqk2o5rMyiLPtCoWuLAZwg)                        | Beginner     | Unknown    
 | **2020 Unite - Now Videos:**                    |              |        
 | [New functionality in DOTS Physics](https://www.youtube.com/watch?v=n_5RGdF7Doo)                        | Beginner     | Unknown                                                        
 | **2019 Unite - Copenhagen Videos:**                    |              |                                                                                                        
