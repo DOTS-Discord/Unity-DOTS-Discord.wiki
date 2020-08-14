@@ -13,6 +13,7 @@ Common requests that we see in the #dots Discord channel, and we're hoping for c
 
 * Instantiating Hybrid ECS
 * Prefabs
+* Feeding Data from GameObject to ECS
 * Recommended GameObject Structure for Future Migration
 * Destroying Hybrid ECS
 * Working with Singletons (the correct way)
