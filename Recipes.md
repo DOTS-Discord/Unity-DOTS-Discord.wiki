@@ -1,4 +1,4 @@
-Recipes how to accomplish common (and uncommon) but necessary tasks within Unity using the ECS and Jobs system.
+Recipes for common (and uncommon) but necessary real world scenarios within Unity using the ECS and Jobs system.
 
 ## Real World DOTS:
 * [Selecting a Single Entity by a Component](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Selecting-a-Single-Entity-by-a-Component)
