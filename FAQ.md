@@ -20,7 +20,7 @@ But, we really recommend you only come into DOTS if:
 ## I'm new to Unity, should I use DOTS or ECS?
 For DOTS, and making Jobs... I would say yes, as long as you understand that the API does change now and again and you'll want to keep it up to date.
 
-Jobs, Unity.Mathematics and the Burst Compiler can add so much performance to your game, even used here in there in spots that are computation heavy. Getting into this workflow you'll learn about the Unity Profiler, structuring and creating Jobs, and managing that data that will serve you well for years to come.
+Jobs, Unity.Mathematics and the Burst Compiler can add so much performance to your game, even in spots that are computation heavy. Getting into this workflow you'll learn about the Unity Profiler, structuring and creating Jobs, and managing that data that will serve you well for years to come.
 
 For ECS, really... I recommend no. Nobody will stop you, but recommend this mostly because the documentation is terrible, and secondly the current system is in a state of wild fluctuation and you'll need to be updating lots of code a few times a year.
 
