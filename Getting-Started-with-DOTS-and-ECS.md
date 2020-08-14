@@ -14,6 +14,11 @@ So, here are my recommendations of the things that helped me sort out what's wha
 
 Here's a big list of [additional external resources](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Information-Sources) (tutorials, videos, etc) for further study.
 
+
+## DOTS Installation instructions
+Here are instructions on how to [install the DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Installing-DOTS-Package-in-Unity-2020.1), and also a list of the [latest DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages).
+
+
 ## What Next?
 Well, the best way is to get into it by doing. I recommend making a new project and then trying some simple things out yourself. Make some ECS things. Make some Jobs.
 
@@ -25,8 +30,5 @@ If it's faster, you win. Evaluate your next move.
 
 If it's slower, you didn't lose. But try to determine why. You might be surprised, and you will definitely learn something new
 
+
 Best of luck on your journey!
-
-## DOTS Installation instructions
-
-Here are instructions on how to [install the DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Installing-DOTS-Package-in-Unity-2020.1), and also a list of the [latest DOTS packages](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages).
