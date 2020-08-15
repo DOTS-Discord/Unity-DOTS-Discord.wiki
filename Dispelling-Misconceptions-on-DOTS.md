@@ -53,7 +53,7 @@ The job system is a system where you can write multi-threaded code natively onto
 
 It's basically async in C# but without C#'s safety net. Primitive, barbaric, prone to mem leaks if you're not careful, but fast and beautiful.
 
-Now the job system doesn't necessarily mean it doesn't HAVE safety checks. Such as it doesn't like managed objects, objects in general, only blittable types. But its crazy fast.
+Now the job system doesn't necessarily mean it doesn't HAVE safety checks. In fact, Unity has very strict safety checks to keep your game from memory leaking. Such as it doesn't like managed objects, objects in general, only blittable types. But its crazy fast.
 
 #### "But what am I going to do with it if it doesn't take GameObjects in?"
 
