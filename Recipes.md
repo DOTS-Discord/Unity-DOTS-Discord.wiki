@@ -7,6 +7,9 @@ Recipes for common (and uncommon) but necessary real world scenarios within Unit
 * [Manual Iteration](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Manual-Iteration;-Unsafe-Direct-Pointer-Manipulation)
 * [Fixed Timestep](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Run-ComponentSystemGroups-on-a-fixed-timestep)
 
+## Hybrid Components
+* [Adding Hybrid Components](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Adding-Hybrid-Components)
+
 ### Task List
 
 Common requests that we see in the #dots Discord channel, and we're hoping for contributors.
