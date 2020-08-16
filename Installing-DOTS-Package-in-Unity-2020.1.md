@@ -10,6 +10,7 @@ In Unity 2020.1, [Unity decided to hide many developer and preview packages](htt
 7. You may need to click an empty space in the Package Manager if nothing happens in 10 seconds
 8. You should see progress bars and then the Hybrid Rendering package appear in the In Project list
 
+For a list of all current DOTS packages, see [here](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages).
 
 ### Note:
 
