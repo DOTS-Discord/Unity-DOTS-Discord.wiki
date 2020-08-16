@@ -50,14 +50,11 @@ That's why in [this page](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wik
 #### "So what's the compromise then? What's a good way to write fast high performance code without going to the hassle of ECS Unity?"
 
 Enter, the Job System and the Burst Compiler.
-
 ## Job System
 
-The job system is a system where you can write multi-threaded code natively onto the thread.
+The job system is a system where you can write multi-threaded code natively onto the thread, safely.
 
-It's basically async in C# but without C#'s safety net. Primitive, barbaric, prone to mem leaks if you're not careful, but fast and beautiful.
-
-Now the job system doesn't necessarily mean it doesn't HAVE safety checks. In fact, Unity has very strict safety checks to keep your game from memory leaking. Such as it doesn't like managed objects, objects in general, only blittable types. But its crazy fast.
+Whereas in other threading solutions, where you are expected to manage the thread yourself, Unity removes that free-form ability and imposes strict rules on how to use the Job System. Such rules are, cannot pass managed objects, static variables, and you can only use blittable types.
 
 #### "But what am I going to do with it if it doesn't take GameObjects in?"
 
