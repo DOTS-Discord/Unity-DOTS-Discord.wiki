@@ -69,6 +69,8 @@ One of the things that makes ECS wickedly fast is linear memory layout. And this
 Let's say you want to update all the positions of your Entities.
 Well, all the CPU will do is change all the values that's in column 1, it doesn't need to turn left, right, or up to look for a Position Component, all it needs is to go down and change values, that it! This makes the instruction very predictable for the CPU to do.
 
+#### Note: in memory, there isn't any particular order in them. But again, this is just visualization at a high-level.
+
 ### Systems and Querying data
 ***
 
@@ -105,7 +107,12 @@ And like I said before, the system will move left to right, up to down, performi
 
 `If this is how ECS is, why can't we just use lists or arrays then in monobehaviours and have a script that only has an update loop to work on them?`
 
-Each monobehaviour component is a class. Each class is a reference type. And each reference type is stored in the heap. Meaning, they're not really close to one another. The purpose of ECS is making your CPU spend more time doing the work, rather than spend time waiting for the RAM to throw in another position variable because it somehow got stored at the other end of the memory address. ECS doesn't make sense now if your code is "spotty" in memory.
+Each Monobehaviour component is a class. Each class is a reference type. And each reference type is stored in the memory randomly. The purpose of ECS is making your CPU spend more time doing the work, rather than spend time waiting for the RAM to throw in another position variable because it somehow got stored at the other end of the memory address. ECS doesn't make sense now if your code is "spotty" in memory.
+
+Cache-hits is also a big factor here,
+What are cache hits? You see, the CPU is given an entire cache line. Line. Let that sink in. Imagine if you will that you need to process 1 single data. maybe it's a kilobyte of data. And your entire cache line is about 16KB (there's a math to compute for that, but I dont remember), and somehow that data is in the middle of the cache line. Once you process that data, the rest of the cache line gets dropped. That's a entire 15KB worth of fast memory that we just wasted.
+
+Cache's are extremely fast and in Monobehaviour Unity, we're wasting all that cache lines just to process a single data. What we want, is to fill up that cache line top to bottom, left to right, and process them as a batch/group. Rather than one at a time.
 
 That's why in ECS, data, and how you use and store that data, should be the central driving plot of your development.
 
