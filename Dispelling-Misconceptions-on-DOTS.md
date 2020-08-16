@@ -13,7 +13,11 @@ Together they lay out the foundation upon which Unity will base other modules(su
 
 ## The Entity Component System(ECS)
 
-Is a way to write your code that you achieve linear memory layout. This means that the data you want to process next is right next to whatever you're processing right now. This reduces seek time and makes CPU do more work to churn out your output data faster!
+Is an architectural pattern that is mostly comprised of Entities, Components and Systems. Entities are just containers for your Components which are the data of your Entities, and Systems process that data. With Unity's ECS, it aims to address some of the performance cost with the current gameObject implementation.
+
+1. Not data cache friendly.
+2. Not instruction cache friendly.
+3. Entanglement of data, and code. (it does not mean that you can't declare variables in systems)
 
 ### Unity's ECS is not a subsystem! It's basically its own engine in and of itself.
 
