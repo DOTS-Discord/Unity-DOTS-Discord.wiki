@@ -26,7 +26,7 @@ public class AnimatorParamsSystem : SystemBase
 {
   protected override void OnUpdate() 
   {
-    Entities.ForEach((Animator animator) => // You cannot access hybrid components with a ref keyword
+    Entities.ForEach((Animator animator) => // You cannot access hybrid components with a ref keyword (the pattern won't match)
     {
       // Do some logic with the animator. For example you can set the animator parameters.
     }).WithoutBurst().Run(); // Hybrid components are not compatible with Burst compiler as they are managed objects.
