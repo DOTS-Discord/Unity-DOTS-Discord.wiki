@@ -17,3 +17,5 @@ For a list of all current DOTS packages, see [here](https://github.com/DOTS-Disc
 The Entities package won't appear in your Package Manager.
 
 But you can check the Hybrid Renderer's dependencies and you'll see it's checked. If you want to see the Entities package in your Package Manager, paste in "com.unity.entities" in the "Add Package from git URL..." and click "Add"
+
+That trick also works with all the packages on the [list](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Current-Packages)
