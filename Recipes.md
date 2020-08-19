@@ -2,6 +2,7 @@ Recipes for common (and uncommon) but necessary real world scenarios within Unit
 
 ## Real World DOTS:
 * [Selecting a Single Entity by a Component](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Selecting-a-Single-Entity-by-a-Component)
+* [Attatch BlobAsset to Entity](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Attach-BlobAsset-to-Entity)
 * [Authoring to Create Colliders from Standard Unity Terrains](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Authoring-to-create-colliders-from-standard-unity-terrains)
 * [Single Source of Truth and Database like behaviour in ECS](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Single-Source-of-Truth-and-Database-like-behaviour-in-ECS)
 * [Manual Iteration](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/Manual-Iteration;-Unsafe-Direct-Pointer-Manipulation)
