@@ -14,7 +14,7 @@ Entities
 
 
 **Run()**
-Will execute the job right now. This is useful when you know it's going to be needed immediately
+Will execute the job right now. This is useful when you know it's going to be needed immediately, or is a small task
 
 **Schedule()**
 Will execute the job to run, when it can. This is useful when you know it's needed sometime, but it's not urgent
@@ -47,9 +47,13 @@ There's also the possibility that this works well if you have just a few Entitie
 
 When it needs to be _right now_. A case for this is initialization, where you need to be assured that the task was run. This is rarer than you think though, if you've set up your dependency and data topology correctly. Let Unity do it's magic.
 
+Run is also useful if you're just doing some very basic maths on a small number of entities. In this situation, you may actually find that Run is faster due to eliminating the scheduling penalty
+
+
 ### When to use Schedule
 
 This should be your default if you're working on small quantities of Entities on each query. You keep in mind the dependencies and have them clearly marked on your systems. Your data topology in IComponentData structs is optimal. You've setup your code in the system to be Burst capable. You are zen.
+
 
 ## Final Thoughts
 The only way to really know is to run against actual game data and situations, and profile. Not hypothetical data just to prove you can put big numbers on the screen, but actual realistic data that represents gameplay in a variety of situations.
