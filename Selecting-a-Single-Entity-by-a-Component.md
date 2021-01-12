@@ -39,7 +39,7 @@ public class SystemPlayerMove : SystemBase
           // so we can move them around! In fact, we can access virtually any Component 
           // (by adding a ref to it in our ForEach loop) on our Player entity and modify it here.
 
-          translation.value.x += 1;
+          translation.Value.x += 1;
 
 
         }).Run();
@@ -93,15 +93,11 @@ We are using the GetSingletonEntity() method, which means there can only be ONE 
 
 public class SystemMonstersChasePlayer : SystemBase
 {    
-    public EntityQuery playerQuery;
     public Entity playerEntity;
 
     protected override void OnCreate()
     {
-        // These lines make sure an Entity with the Player component exists
-        // before we try to grab the Entity!
-        playerQuery = GetEntityQuery(ComponentType.ReadOnly<Player>());
-        RequireForUpdate(playerQuery);
+        RequireSingletonForUpdate<Player>();
     }
 
     protected override void OnStartRunning()
@@ -123,7 +119,7 @@ public class SystemMonstersChasePlayer : SystemBase
          // You could have all the monsters chase the player around by
          // using playerEntityTranslation.Value here!
 
-       }).WithoutBurst().Run();
+       }).Run();
 
     }
 }
