@@ -12,7 +12,7 @@ So, here are my recommendations of the things that helped me sort out what's wha
 4. [Options for Entity Interaction](https://www.youtube.com/watch?v=KuGRkC6wzMY)
 5. [GameObject Conversion and SubScene](https://gametorrahod.com/game-object-conversion-and-subscene/)
 
-Here's a big list of [additional external resources](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Information-Sources) (tutorials, videos, etc) for further study.
+Here's a big list of [additional external resources](https://github.com/DOTS-Discord/Unity-DOTS-Discord/wiki/External-Resources) (tutorials, videos, etc) for further study.
 
 
 ## DOTS Installation instructions
