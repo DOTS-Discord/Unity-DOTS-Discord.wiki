@@ -1,6 +1,6 @@
 _by Script_
 
-> ECS 0.13
+> ECS 0.17
 
 **Important:** Make sure that the GameObject to which you attach the DotsTerrainCollider has the same transform values as the original terrain.
 
@@ -13,6 +13,9 @@ _by Script_
 [DisallowMultipleComponent]
 public class DotsTerrainCollider : MonoBehaviour, IConvertGameObjectToEntity, IDeclareReferencedPrefabs
 {
+    [Range( 10, 2000 ), Tooltip( "Trees are split into Compound Colliders containing this amount of instances" )]
+    public int treeCompoundColliderSize = 1900;
+        
     public TerrainData terrainData;
         
     public PhysicsCategoryTags belongsTo;
@@ -38,13 +41,15 @@ public class DotsTerrainCollider : MonoBehaviour, IConvertGameObjectToEntity, ID
 
 ```C#
 
+[ConverterVersion( "Lukas", 6 )]
 [UpdateAfter( typeof( PhysicsBodyConversionSystem ) )]
-public class DotsTerrainColliderConversionSystem  : GameObjectConversionSystem
+public class DotsTerrainColliderConversionSystem : GameObjectConversionSystem
 {
-    protected override void OnUpdate( )
+    protected override unsafe void OnUpdate( )
     {
         Entities.ForEach( ( DotsTerrainCollider physicsTerrain ) =>
         {
+
             var collisionFilter = new CollisionFilter
             {
                 BelongsTo = physicsTerrain.belongsTo.Value,
@@ -55,15 +60,50 @@ public class DotsTerrainColliderConversionSystem  : GameObjectConversionSystem
             var ent = GetPrimaryEntity( physicsTerrain );
 
             var treeColliders = CreateTreeColliderInstances( physicsTerrain.terrainData, this );
-            var terrainCollider = CreateTerrainCollider( physicsTerrain.terrainData, physicsTerrain.collisionMethod, collisionFilter );
-            treeColliders.Length++;
+            var terrainCollider = CreateTerrainCollider( physicsTerrain.terrainData, physicsTerrain.collisionMethod,
+                collisionFilter );
 
-            var terrainAndTrees = treeColliders.AsArray( );
-            terrainAndTrees[treeColliders.Length - 1] = terrainCollider;
+            var blobSize = physicsTerrain.treeCompoundColliderSize;
+            var blobsToCreate = Mathf.CeilToInt( treeColliders.Length / ( float ) blobSize );
+
+            for (int i = 0; i < blobsToCreate; i++)
+            {
+                var treeEntity = this.CreateAdditionalEntity( physicsTerrain );
+
+#if UNITY_EDITOR
+                DstEntityManager.SetName( treeEntity, physicsTerrain.name + $"_TreeCompoundCollider_{i + 1}" );
+#endif
+                var amountOfTreeColliders = math.min( blobSize, treeColliders.Length - i * blobSize );
+
+                var blobInstances =
+                    new NativeArray<CompoundCollider.ColliderBlobInstance>( amountOfTreeColliders, Allocator.TempJob );
+
+                var source = ( byte* ) treeColliders.GetUnsafePtr( ) +
+                             i * blobSize * UnsafeUtility.SizeOf<CompoundCollider.ColliderBlobInstance>( );
+
+                UnsafeUtility.MemCpy( blobInstances.GetUnsafePtr( ), source,
+                    blobInstances.Length * UnsafeUtility.SizeOf<CompoundCollider.ColliderBlobInstance>( ) );
+
+                DstEntityManager.AddComponentData( treeEntity, new Translation( )
+                {
+                    Value = physicsTerrain.transform.position
+                } );
+
+                DstEntityManager.AddComponentData( treeEntity, new Rotation( )
+                {
+                    Value = physicsTerrain.transform.rotation
+                } );
+
+                DstEntityManager.AddComponentData( treeEntity, new PhysicsCollider( )
+                {
+                    Value = CompoundCollider.Create( blobInstances )
+                } );
+            }
+
 
             DstEntityManager.AddComponentData( ent, new PhysicsCollider( )
             {
-                Value = CompoundCollider.Create( terrainAndTrees )
+                Value = terrainCollider
             } );
 
             DstEntityManager.RemoveComponent<DotsTerrainCollider>( ent );
@@ -80,28 +120,33 @@ public class DotsTerrainColliderConversionSystem  : GameObjectConversionSystem
 
         var prefabs = new List<Entity>( );
 
-        foreach ( var prototype in prototypes )
+        foreach (var prototype in prototypes)
         {
             var prefab = conversionSystem.GetPrimaryEntity( prototype.prefab );
 
-            if ( prefab == Entity.Null ) Debug.LogException( new Exception( "Failed to resolve Tree Prototype" ) );
+            if (prefab == Entity.Null)
+                Debug.LogException( new Exception( "Failed to resolve Tree Prototype" ) );
 
             prefabs.Add( prefab );
 
         }
 
-        var instances = new NativeList<CompoundCollider.ColliderBlobInstance>( terrainData.treeInstances.Length, Allocator.TempJob );
+        var instances =
+            new NativeList<CompoundCollider.ColliderBlobInstance>( terrainData.treeInstances.Length,
+                Allocator.TempJob );
 
-        foreach ( var tree in terrainData.treeInstances )
+        foreach (var tree in terrainData.treeInstances)
         {
             var treePosition = ( float3 ) tree.position * terrainData.size;
 
-            if ( !conversionSystem.DstEntityManager.HasComponent<PhysicsCollider>( prefabs[tree.prototypeIndex] ) )
+            if (!conversionSystem.DstEntityManager.HasComponent<PhysicsCollider>( prefabs[tree.prototypeIndex] ))
                 continue;
 
-            var collider = conversionSystem.DstEntityManager.GetComponentData<PhysicsCollider>( prefabs[tree.prototypeIndex] );
+            var collider =
+                conversionSystem.DstEntityManager.GetComponentData<PhysicsCollider>( prefabs[tree.prototypeIndex] );
 
-            if ( !collider.IsValid ) continue;
+            if (!collider.IsValid)
+                continue;
 
             instances.Add( new CompoundCollider.ColliderBlobInstance( )
             {
@@ -113,34 +158,28 @@ public class DotsTerrainColliderConversionSystem  : GameObjectConversionSystem
         return instances;
     }
 
-    private static CompoundCollider.ColliderBlobInstance CreateTerrainCollider( TerrainData terrainData,
+    private static BlobAssetReference<Collider> CreateTerrainCollider( TerrainData terrainData,
         TerrainCollider.CollisionMethod collisionMethod, CollisionFilter filter )
     {
         var size = new int2( terrainData.heightmapResolution, terrainData.heightmapResolution );
         var scale = terrainData.heightmapScale;
 
-        var colliderHeights = new NativeArray<float>( terrainData.heightmapResolution * terrainData.heightmapResolution, Allocator.TempJob );
+        var colliderHeights = new NativeArray<float>( terrainData.heightmapResolution * terrainData.heightmapResolution,
+            Allocator.TempJob );
 
-        var terrainHeights = terrainData.GetHeights( 0, 0, terrainData.heightmapResolution, terrainData.heightmapResolution );
+        var terrainHeights = terrainData.GetHeights( 0, 0, terrainData.heightmapResolution,
+            terrainData.heightmapResolution );
 
 
-        for ( int y = 0; y < size.y; y++ )
-        for ( int x = 0; x < size.x; x++ )
+        for (int y = 0; y < size.y; y++)
+        for (int x = 0; x < size.x; x++)
         {
             var height = terrainHeights[x, y];
             colliderHeights[y + x * size.x] = height;
         }
 
 
-        var colliderBlobInstance = new CompoundCollider.ColliderBlobInstance
-        {
-            Collider = TerrainCollider.Create( colliderHeights, size, scale, collisionMethod, filter ),
-            CompoundFromChild = new RigidTransform {pos = 0, rot = quaternion.identity}
-        };
-
-        colliderHeights.Dispose( );
-
-        return colliderBlobInstance;
+        return TerrainCollider.Create( colliderHeights, size, scale, collisionMethod, filter );
     }
 }
 ```
